@@ -408,3 +408,30 @@ function loop(){
     ctx.clearRect(0, 0, canvas.width, canvas.height);
   }
 }
+
+// === PHOTO GALLERY ===
+const photoGallery = document.getElementById("photoGallery");
+
+// Photo file paths
+const photoFiles = [
+  "./photo_1_2026-01-30_02-40-06.jpg",
+  "./photo_2_2026-01-30_02-40-06.jpg",
+  "./photo_3_2026-01-30_02-40-06.jpg",
+  "./photo_4_2026-01-30_02-40-06.jpg",
+  "./photo_5_2026-01-30_02-40-06.jpg",
+  "./photo_6_2026-01-30_02-40-06.jpg"
+];
+
+// Create photo slots with images
+function initializePhotoSlots() {
+  photoGallery.innerHTML = "";
+  photoFiles.forEach((photoPath, index) => {
+    const photoItem = document.createElement("div");
+    photoItem.className = "photo-item";
+    photoItem.innerHTML = `<img src="${photoPath}" alt="Our photo ${index + 1}">`;
+    photoGallery.appendChild(photoItem);
+  });
+}
+
+// Initialize photo slots on page load
+initializePhotoSlots();

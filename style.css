@@ -661,6 +661,93 @@ button{
   font-size: 10px;
 }
 
+/* Photo Gallery */
+.photo-upload-section{
+  text-align: center;
+}
+
+.upload-btn{
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #ec4899, #f43f5e);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  transition: all .2s ease;
+  margin-bottom: 10px;
+}
+
+.upload-btn:hover{
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(239, 68, 68, .4);
+}
+
+.upload-btn:active{
+  transform: scale(0.95);
+}
+
+.photo-gallery{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+  min-height: 50px;
+}
+
+.photo-item{
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
+  animation: photoSlide .4s ease;
+}
+
+.photo-item img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .2s ease;
+}
+
+.photo-item:hover img{
+  transform: scale(1.05);
+}
+
+.photo-item .delete-photo{
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: rgba(255, 0, 0, .8);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.photo-item:hover .delete-photo{
+  opacity: 1;
+}
+
+.delete-photo:hover{
+  background: rgba(255, 0, 0, 1);
+}
+
+@keyframes photoSlide{
+  from { transform: scale(0.8) rotateY(90deg); opacity: 0; }
+  to { transform: scale(1) rotateY(0); opacity: 1; }
+}
+
 /* overlay celebration */
 .overlay{
   position:fixed;
