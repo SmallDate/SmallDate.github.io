@@ -13,6 +13,7 @@
 
   <div class="hearts" id="hearts"></div>
 
+  
   <main class="card" role="main" aria-label="Date invite">
     <div class="sparkle" aria-hidden="true"></div>
 
@@ -20,19 +21,82 @@
       <div class="badge" aria-hidden="true">💌</div>
       <div>
         <h1>One tiny question…</h1>
-        <div class="mini">but it’s very important</div>
+        <div class="mini">but it's very important</div>
       </div>
     </div>
 
-    <p class="sub">February 13, a small coffee date? 🌷✨</p>
-    <div class="hint">🍓 Promise: it’ll be fun, safe, and full of good vibes.</div>
-
-    <div class="buttonsWrap" id="arena">
-      <button id="yesBtn" type="button">Yes 💖</button>
-      <button id="noBtn" type="button" aria-label="No (playful button)">No 🙈</button>
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-tab="question">Question 💬</button>
+      <button class="tab-btn" data-tab="romantic">Romantic 💕</button>
     </div>
 
-    <div class="footer">Tip: try clicking “No”… if you can 😄</div>
+    <!-- Question Tab -->
+    <div id="question" class="tab-content active">
+      <p class="sub">February 13, a small coffee date? 🌷✨</p>
+      <div class="hint">🍓 Promise: it'll be fun, safe, and full of good vibes.</div>
+
+      <div class="buttonsWrap" id="arena">
+        <button id="yesBtn" type="button">Yes 💖</button>
+        <button id="noBtn" type="button" aria-label="No (playful button)">No 🙈</button>
+      </div>
+
+      <div class="footer">Tip: try clicking "No"… if you can 😄</div>
+    </div>
+
+    <!-- Romantic Tab -->
+    <div id="romantic" class="tab-content">
+      <h3>💕 Our Story</h3>
+      
+      <div class="fun-section">
+        <button id="loveLetterBtn" class="fun-btn">Love Letter 💌</button>
+        <div id="letterDisplay" class="letter-display"></div>
+      </div>
+
+      <div class="fun-section">
+        <button id="reasonsBtn" class="fun-btn">Why I Love You 💗</button>
+        <p id="reasonDisplay" class="reason-display"></p>
+      </div>
+
+      <div class="fun-section">
+        <button id="memoriesBtn" class="fun-btn">Our Memories 📸</button>
+        <div id="memoriesDisplay" class="memories-grid"></div>
+      </div>
+
+      <div class="fun-section">
+        <button id="futureBtn" class="fun-btn">Our Future Dreams 🌟</button>
+        <p id="futureDisplay" class="future-display"></p>
+      </div>
+
+      <div class="fun-section">
+        <button id="complimentBtn" class="fun-btn">Sweet Compliments 🥰</button>
+        <p id="complimentDisplay" class="compliment-display"></p>
+      </div>
+
+      <div class="fun-section">
+        <button id="starBtn" class="fun-btn">Make A Wish ⭐</button>
+        <div id="starsContainer" class="stars-container"></div>
+      </div>
+
+      <div class="fun-section">
+        <button id="guitarBtn" class="fun-btn">Love Song 🎵</button>
+        <p id="lyricDisplay" class="lyric-display"></p>
+        <div id="audioControls" style="margin-top: 10px; display: none;">
+          <audio id="loveAudio" style="width: 100%; margin-bottom: 10px;" controls>
+            <source src="./Adelle_-_Love_song_N_D_(mp3.pm).mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+          <div>
+            <button id="toggleAudio" class="audio-btn">▶ Play</button>
+            <button id="stopAudio" class="audio-btn">⏹ Stop</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="fun-section">
+        <button id="loveMapBtn" class="fun-btn">Love Map 🗺️</button>
+        <div id="loveMapDisplay" class="love-map-display"></div>
+      </div>
+    </div>
   </main>
 
   <div class="overlay" id="overlay" aria-hidden="true">
